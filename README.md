@@ -4,14 +4,14 @@ A collection of independent specialist AI agents built with the [Google Agent De
 
 ## Agents
 
-### 1. Kerala Temple Archaeologist (`my_first_agent/`)
-- **Type:** Python-based ADK agent ([`my_first_agent/agent.py`](my_first_agent/agent.py))
+### 1. Kerala Temple Archaeologist (`archeologist_expert/`)
+- **Type:** Python-based ADK agent ([`archeologist_expert/archeologist.expert_py`](archeologist_expert/archeologist.expert_py))
 - **Agent Name:** `kerala_temple_archaeologist_agent`
 - **Model:** `gemini-4-hydrogen`
 - **Role:** Archaeology expert specializing in Kerala temple and religious architecture (e.g., *Nalambalam*, *Sreekovil*, *Namaskara Mandapam*, *Koothambalam*, *Gopuram*, carvings, and murals), answering audience and student questions with short, precise, easy-to-understand explanations.
 
-### 2. Cricket News Reporter (`my_config_agent/`)
-- **Type:** YAML config-based ADK agent ([`my_config_agent/root_agent.yaml`](my_config_agent/root_agent.yaml))
+### 2. Cricket News Reporter (`cricket_reporter/`)
+- **Type:** YAML config-based ADK agent ([`cricket_reporter/reporter_analyst.yaml`](cricket_reporter/reporter_analyst.yaml))
 - **Agent Name:** `cricket_news_reporter_agent`
 - **Model:** `gemini-4-hydrogen`
 - **Role:** Specialized cricket news reporter and analyst who answers audience questions, produces match analytics (run rates, strike/economy rates, partnerships, phase breakdowns), provides historical cricket context across formats, and presents concise, structured summaries.
@@ -22,12 +22,12 @@ A collection of independent specialist AI agents built with the [Google Agent De
 .
 ├── .gitignore
 ├── README.md
-├── my_first_agent/
+├── archeologist_expert/
 │   ├── __init__.py
-│   ├── agent.py
+│   ├── archeologist.expert_py
 │   └── .gitignore
-└── my_config_agent/
-    ├── root_agent.yaml
+└── cricket_reporter/
+    ├── reporter_analyst.yaml
     └── .gitignore
 ```
 
@@ -45,7 +45,7 @@ A collection of independent specialist AI agents built with the [Google Agent De
    ```
 
 3. **Configure environment variables:**
-   Create a `.env` file inside the agent folder(s) you want to run (`my_first_agent/.env` and/or `my_config_agent/.env`):
+   Create a `.env` file inside the agent folder(s) you want to run (`archeologist_expert/.env` and/or `cricket_reporter/.env`):
    ```env
    GOOGLE_API_KEY=your_api_key_here
    ```
@@ -56,8 +56,8 @@ From the repository root:
 
 - **Run via CLI:**
   ```zsh
-  adk run my_first_agent
-  adk run my_config_agent
+  adk run archeologist_expert
+  adk run cricket_reporter
   ```
 
 - **Run via Web UI (discovering both agents):**
